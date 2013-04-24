@@ -1,1 +1,4 @@
-Welcome to the centos wiki!
+- [Base install of CentOS](wiki/Base)
+
+
+
