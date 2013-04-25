@@ -1,5 +1,4 @@
-- [Base install of CentOS](Base)
-- [Subversion server setup](Subversion)
-- [Git server setup](Git)
-
+- [Base install of CentOS](/csusbdt/centos/wiki/Base)
+- [Subversion server setup](/csusbdt/centos/wiki/Subversion)
+- [Git server setup](/csusbdt/centos/wiki/Git)
 
