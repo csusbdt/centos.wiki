@@ -1,4 +1,5 @@
-- [Base install of CentOS](wiki/Base)
+- [Base install of CentOS](Base)
+- [Subversion server setup](Subversion)
 
 
 
